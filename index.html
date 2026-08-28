@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Você no Centro — Resumo da Mentoria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --onyx:#15130f;
+    --onyx-soft:#221f19;
+    --ivory:#f6f1e6;
+    --ivory-dim:#e8e0cd;
+    --gold:#c6a15b;
+    --gold-soft:#dcc389;
+    --line: rgba(198,161,91,0.35);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--onyx);
+    font-family:'Montserrat',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    max-width:920px;
+    margin:0 auto;
+    padding:0 32px 80px;
+  }
+  header.hero{
+    background:var(--onyx);
+    color:var(--ivory);
+    padding:64px 32px 56px;
+    text-align:center;
+    margin-bottom:56px;
+  }
+  .eyebrow{
+    font-family:'Montserrat',sans-serif;
+    letter-spacing:0.32em;
+    text-transform:uppercase;
+    font-size:11px;
+    color:var(--gold-soft);
+    margin-bottom:18px;
+  }
+  h1{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    font-size:52px;
+    line-height:1.1;
+    margin:0 0 18px;
+  }
+  h1 em{
+    font-style:italic;
+    color:var(--gold-soft);
+  }
+  .hero p{
+    font-family:'Cormorant Garamond',serif;
+    font-size:20px;
+    font-style:italic;
+    color:var(--ivory-dim);
+    max-width:520px;
+    margin:0 auto;
+  }
+  .gold-rule{
+    width:64px;
+    height:1px;
+    background:var(--gold);
+    margin:26px auto 0;
+  }
+  section{ margin-bottom:64px; }
+  .section-label{
+    font-family:'Montserrat',sans-serif;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    font-size:11px;
+    color:var(--gold);
+    margin-bottom:10px;
+  }
+  h2{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    font-size:32px;
+    margin:0 0 20px;
+    color:var(--onyx);
+  }
+  p{
+    font-size:16.5px;
+    line-height:1.75;
+    color:#3a362e;
+    margin:0 0 16px;
+  }
+  .missao{
+    background:var(--onyx);
+    color:var(--ivory);
+    padding:40px 44px;
+    position:relative;
+  }
+  .missao::before{
+    content:"";
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:3px;
+    background:linear-gradient(90deg,var(--gold),transparent 70%);
+  }
+  .missao .section-label{ color:var(--gold-soft); }
+  .missao h2{ color:var(--ivory); }
+  .missao p{ color:var(--ivory-dim); }
+  .missao p:last-child{ margin-bottom:0; }
+  .missao strong{ color:var(--gold-soft); font-weight:500; }
+
+  .diagram-card{
+    border:1px solid var(--line);
+    padding:36px 36px 28px;
+    background:#fffdf8;
+  }
+  .diagram-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:600;
+    font-size:24px;
+    margin:0 0 8px;
+    color:var(--onyx);
+  }
+  .diagram-card .instr{
+    font-size:15px;
+    color:#5a5548;
+    margin-bottom:24px;
+    max-width:640px;
+  }
+  .diagram-wrap{
+    display:flex;
+    justify-content:center;
+  }
+  svg text{ font-family:'Montserrat',sans-serif; }
+  .quad-label{ font-size:13px; fill:var(--onyx); font-weight:500; }
+  .quad-label tspan{ fill:#6b6656; font-weight:400; }
+  .core-label{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    font-size:26px;
+    fill:var(--ivory);
+  }
+
+  .legend{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px 28px;
+  }
+  .legend div{
+    font-size:13.5px;
+    color:#5a5548;
+    display:flex;
+    gap:8px;
+    align-items:baseline;
+  }
+  .legend .dot{
+    width:7px;height:7px;border-radius:50%;
+    background:var(--gold);
+    display:inline-block;
+    flex-shrink:0;
+    transform:translateY(-2px);
+  }
+
+  .closing{
+    text-align:center;
+    padding:52px 24px 8px;
+    border-top:1px solid var(--line);
+  }
+  .closing h2{ font-size:28px; }
+  .signature{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    font-size:22px;
+    color:var(--gold);
+    margin-top:18px;
+  }
+  @media (max-width:640px){
+    h1{ font-size:38px; }
+    .missao, .diagram-card{ padding:28px 22px; }
+    svg{ width:100%; height:auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">Prazer Sagrado · Resumo da Mentoria</div>
+  <h1>Você no <em>Centro</em></h1>
+  <div class="gold-rule"></div>
+  <p>O fim de agradar todo mundo começa quando você percebe quem, hoje, decide por você.</p>
+</header>
+
+<div class="page">
+
+  <section>
+    <div class="section-label">Tema Central</div>
+    <h2>Parar de agradar todo mundo</h2>
+    <p>Ontem, na mentoria, falamos sobre um movimento simples de nomear e difícil de viver: parar de agradar todo mundo. Não porque agradar seja um defeito — mas porque, quando isso vira hábito, você deixa de ser o centro da sua própria vida e passa a girar em torno do que os outros esperam de você.</p>
+    <p>O primeiro passo não é dizer não para todo mundo, de uma vez. É perceber com clareza quem mais influencia as suas decisões hoje — e em quais momentos essa influência te coloca num lugar de se prejudicar. Só se enxerga aquilo que se olha de frente.</p>
+  </section>
+
+  <section class="missao">
+    <div class="section-label">Sua missão · Próximos 7 dias</div>
+    <h2>Colocar-se em primeiro lugar</h2>
+    <p>Nos próximos sete dias, sempre que puder, <strong>não aceite algo que você não queira</strong> — mesmo que seja difícil no início. Antes de responder, respire fundo. Olhe a situação com mais calma e mais sabedoria antes de reagir.</p>
+    <p>E se, ainda assim, você não conseguir dar a resposta que gostaria: tudo bem. O que importa aqui não é acertar toda vez — é ficar consciente de que você quer, cada vez mais, melhorar nisso. Não é cobrança. É <strong>autocobrança</strong>, gentil e constante, só para você conseguir enxergar com mais clareza quem mais te impacta.</p>
+  </section>
+
+  <section>
+    <div class="section-label">Exercício</div>
+    <h2>O Mapa das Pessoas</h2>
+    <p>Para te ajudar a enxergar isso com mais nitidez, preparamos um pequeno exercício visual. Ele tem dois núcleos — e você é o centro dos dois.</p>
+
+    <div class="diagram-card" style="margin-bottom:28px;">
+      <h3>Núcleo 1 — Pessoas para quem tenho dificuldade de dizer não</h3>
+      <p class="instr">No centro está você. Escreva os nomes nos anéis — quanto mais perto do centro, maior a dificuldade de dizer não a essa pessoa. Depois, distribua os nomes entre os quatro quadrantes, de acordo com o que você sente quando diz não para elas.</p>
+      <div class="diagram-wrap">
+        <svg viewBox="0 0 640 640" width="560" height="560">
+          <!-- outer rings -->
+          <circle cx="320" cy="320" r="260" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <circle cx="320" cy="320" r="220" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <circle cx="320" cy="320" r="180" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <circle cx="320" cy="320" r="140" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <circle cx="320" cy="320" r="100" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <!-- quadrant divider lines -->
+          <line x1="320" y1="60" x2="320" y2="580" stroke="var(--gold)" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>
+          <line x1="60" y1="320" x2="580" y2="320" stroke="var(--gold)" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>
+          <!-- core -->
+          <circle cx="320" cy="320" r="55" fill="var(--onyx)" stroke="var(--gold)" stroke-width="1.5"/>
+          <text x="320" y="330" text-anchor="middle" class="core-label">eu</text>
+
+          <!-- quadrant labels -->
+          <text x="500" y="70" text-anchor="middle" class="quad-label">
+            <tspan x="500" dy="0">Pessoas que</tspan>
+            <tspan x="500" dy="16">sinto que</tspan>
+            <tspan x="500" dy="16">ficam tristes</tspan>
+          </text>
+
+          <text x="140" y="70" text-anchor="middle" class="quad-label">
+            <tspan x="140" dy="0">Pessoas que</tspan>
+            <tspan x="140" dy="16">acho que</tspan>
+            <tspan x="140" dy="16">ficam tristes</tspan>
+          </text>
+
+          <text x="140" y="580" text-anchor="middle" class="quad-label">
+            <tspan x="140" dy="0">Pessoas que</tspan>
+            <tspan x="140" dy="16">percebo que</tspan>
+            <tspan x="140" dy="16">ficaram tristes</tspan>
+          </text>
+
+          <text x="500" y="580" text-anchor="middle" class="quad-label">
+            <tspan x="500" dy="0">Pessoas que</tspan>
+            <tspan x="500" dy="16">me excluem</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="legend">
+        <div><span class="dot"></span>Quanto mais perto do centro, maior a dificuldade de dizer não</div>
+        <div><span class="dot"></span>Cada quadrante representa uma reação diferente ao seu não</div>
+      </div>
+    </div>
+
+    <div class="diagram-card">
+      <h3>Núcleo 2 — Pessoas com quem me sinto livre</h3>
+      <p class="instr">Agora escreva os nomes das pessoas para quem você consegue dizer sim ou não sem se sentir culpada, sem se sentir atingida. São as pessoas com quem vale a pena estar mais perto — porque perto delas, você continua sendo você.</p>
+      <div class="diagram-wrap">
+        <svg viewBox="0 0 640 340" width="560" height="298">
+          <circle cx="320" cy="170" r="150" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <circle cx="320" cy="170" r="110" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <circle cx="320" cy="170" r="70" fill="none" stroke="var(--line)" stroke-width="1"/>
+          <circle cx="320" cy="170" r="45" fill="var(--onyx)" stroke="var(--gold)" stroke-width="1.5"/>
+          <text x="320" y="179" text-anchor="middle" class="core-label" style="font-size:22px;">eu</text>
+        </svg>
+      </div>
+      <div class="legend" style="grid-template-columns:1fr;">
+        <div><span class="dot"></span>Sem quadrantes — aqui não importa a distância, importa a liberdade que você sente perto delas</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="closing">
+    <div class="section-label">Até semana que vem</div>
+    <h2>Te espero na próxima mentoria</h2>
+    <p>Traga seu mapa preenchido — vamos conversar sobre o que você percebeu.</p>
+    <div class="signature">Com carinho, Sambeleleny</div>
+  </div>
+
+</div>
+</body>
+</html>
